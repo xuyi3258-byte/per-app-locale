@@ -1,0 +1,12 @@
+# Build output and local state -- never commit these.
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Locally downloaded toolchain (JDK / Gradle / Android SDK), if present.
+tools/
